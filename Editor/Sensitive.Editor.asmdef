@@ -1,0 +1,11 @@
+{
+    "name": "Sensitive.Editor",
+    "rootNamespace": "SensitiveWordSystem.Editor",
+    "references": [
+        "Sensitive.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

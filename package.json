@@ -1,0 +1,14 @@
+{
+  "name": "com.flochen.sensitive-filter",
+  "displayName": "Sensitive Word System",
+  "version": "1.0.0",
+  "description": "High-performance sensitive word filter for Unity",
+  "unity": "2021.3",
+  "author": {
+    "name": "flochen",
+    "email": "flochen333@qq.com"
+  },
+  "dependencies": {
+    "jp.hadashikick.vcontainer": "1.13.2"
+  }
+}
